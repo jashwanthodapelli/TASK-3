@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Quiz Master</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="container">
+
+    <h1>Quiz Master 🎯</h1>
+
+    <div class="quiz-box">
+
+      <div class="top-bar">
+
+        <div class="question-number" id="question-number">
+          Question 1 of 3
+        </div>
+
+        <div class="score-live" id="score-live">
+          Score: 0
+        </div>
+
+      </div>
+
+      <h2 id="question">
+        Loading Question...
+      </h2>
+
+      <div class="options">
+
+        <button class="option-btn"></button>
+        <button class="option-btn"></button>
+        <button class="option-btn"></button>
+        <button class="option-btn"></button>
+
+      </div>
+
+      <button id="next-btn">
+        Next Question →
+      </button>
+
+    </div>
+
+    <div class="score-box" id="score-box">
+
+      <h2>🎉 Quiz Completed!</h2>
+
+      <p>Your Final Score</p>
+
+      <h1 id="score"></h1>
+
+    </div>
+
+    <hr>
+
+    <div class="api-section">
+
+      <h2>😂 Random Joke Generator</h2>
+
+      <div class="joke-box">
+
+        <p id="joke">
+          Click the button to generate a joke...
+        </p>
+
+      </div>
+
+      <button id="joke-btn">
+        Generate Joke
+      </button>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
